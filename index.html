@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rodrigo Burgos — Senior Software Engineer</title>
+  <meta name="description" content="Senior Software Engineer focused on distributed systems, high-performance APIs and cloud infrastructure in Rust, Go and TypeScript.">
+  <meta property="og:title" content="Rodrigo Burgos — Senior Software Engineer">
+  <meta property="og:description" content="Distributed systems, high-performance APIs and cloud infrastructure in Rust, Go and TypeScript.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Rodrigo Burgos, home">rb<span>.</span></a>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-cv" href="assets/Rodrigo_Burgos_Resume.pdf" download>Résumé ↓</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="eyebrow">Senior Software Engineer · Remote, Brazil</p>
+      <h1>Rodrigo Burgos</h1>
+      <p class="lede">
+        I build distributed systems, high-performance APIs and the cloud
+        infrastructure underneath them — mostly in <strong>Rust</strong>,
+        <strong>Go</strong> and <strong>TypeScript</strong>.
+      </p>
+      <p class="sub">
+        Five-plus years across multi-tenant SaaS, EVM and Solana protocols, and
+        self-hosted LLM serving on GKE. I lead projects end-to-end: architecture,
+        Terraform and Pulumi, CI/CD with Workload Identity Federation, and
+        production operation.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="assets/Rodrigo_Burgos_Resume.pdf" download>Download résumé (PDF)</a>
+        <a class="btn" href="mailto:rodrigoburgos@live.com">rodrigoburgos@live.com</a>
+      </div>
+      <ul class="links">
+        <li><a href="https://github.com/burgossrodrigo" rel="me noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/burgossrodrigo" rel="me noopener">LinkedIn</a></li>
+        <li><a href="https://dev.to/burgossrodrigo" rel="me noopener">dev.to</a></li>
+        <li><a href="https://medium.com/@burgossrodrigo" rel="me noopener">Medium</a></li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <p class="when">05/2026 – 08/2026</p>
+        <div>
+          <h3>Senior Software Engineer <span>Tokenflow Labs</span></h3>
+          <p class="stack">Rust · Cloud infrastructure · Multi-tenant SaaS</p>
+          <ul>
+            <li>Built the Stripe billing service in Rust (Axum, sqlx, PostgreSQL): subscriptions, an AI-credit ledger with free grants, Checkout sessions and idempotent webhook processing.</li>
+            <li>Designed and shipped the platform's multi-tenant visibility model, backed by regression tests proving one tenant's wallets never reach another tenant's retail session.</li>
+            <li>Provisioned the full GCP stack with Terraform — Cloud Run v2, Cloud SQL PostgreSQL 16 on private IP, Artifact Registry, Secret Manager — and adopted the legacy production estate into IaC with zero-diff imports.</li>
+            <li>Migrated CI/CD to Workload Identity Federation across four repos, eliminating static keys, and hardened delivery with authenticated blue/green smoke tests and an integration suite against ephemeral PostgreSQL as a deploy gate.</li>
+            <li>Built <em>Periphery</em>, a four-crate Cargo workspace (transactions, swaps, notifier, shared) on Axum, sqlx and Tokio, deployed to Cloud Run with per-service identity and a dedicated migration job.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">04/2025 – 04/2026</p>
+        <div>
+          <h3>Software Engineer / DevOps <span>Tilt Network</span></h3>
+          <ul>
+            <li>Designed a modular authorization system in Rust (Axum) with a GuardPolicy trait: a GCP IAM-style model with 34 granular permissions implemented as bitflags.</li>
+            <li>Resolved recurring YugabyteDB OOMKills with automated pod rotation via a Pulumi CronJob with Raft quorum validation.</li>
+            <li>Wrote Pulumi (Go) modules for Debezium, YugabyteDB, Redpanda, Grafana, Tempo and Prometheus; restructured three GKE clusters, saving US$236/month.</li>
+            <li>Designed blue/green deployments for Rust APIs on Cloud Run and GKE with zero downtime and rollback in under five seconds.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">01/2025 – 05/2025</p>
+        <div>
+          <h3>Software Engineer <span>Nexus Software House</span></h3>
+          <ul>
+            <li>Built and deployed bridge smart contracts between Polygon and BSC.</li>
+            <li>Designed AWS infrastructure for a NestJS API and React frontend with Terraform (ECS, ECR, IAM) and GitHub Actions.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">11/2023 – 08/2024</p>
+        <div>
+          <h3>Software Engineer <span>DFB Network</span></h3>
+          <ul>
+            <li>Operated Ethereum (Teku/Besu), Polkadot and Solana validators on GCP.</li>
+            <li>Built REST APIs in Go (Gin) and NestJS integrating Balancer, Curve, Thena and 0x for real-time price and liquidity data.</li>
+            <li>Mentored junior developers on blockchain fundamentals and engineering practice.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">07/2023 – 11/2023</p>
+        <div>
+          <h3>Blockchain Lead <span>Incript</span></h3>
+          <ul>
+            <li>Designed a Proof of Authority protocol in Solidity with an SDK for off-chain interactions.</li>
+            <li>Built NestJS modules for Ethereum and Kafka-based microservices for idempotent Bitcoin transactions.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">10/2022 – 05/2023</p>
+        <div>
+          <h3>Software Engineer <span>TangleSwap</span></h3>
+          <ul>
+            <li>Set up the full development environment: React on Vercel, an Express API on Serverless Framework with GitOps CI/CD, and MongoDB on EC2.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">01/2022 – 09/2022</p>
+        <div>
+          <h3>Lead Fullstack / Blockchain Developer <span>Swapee Finance</span></h3>
+          <ul>
+            <li>Built a DeFi frontend (React, TypeScript, Ethers.js), an orderbook backend, and orderbook and swap-proxy contracts on BSC, Avalanche and Polygon.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">09/2021 – 04/2022</p>
+        <div>
+          <h3>Blockchain Developer <span>HOKK Finance</span></h3>
+          <ul>
+            <li>Built a DeFi interface integrating UniswapV2 across Huobi, BSC and Ethereum, plus a REST API for token OHLC data.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">01/2021 – 08/2026</p>
+        <div>
+          <h3>Senior Software Engineer / Technical Consultant <span>W3N Agency</span></h3>
+          <ul>
+            <li>Lead engineer on client engagements across Web3, backend and cloud infrastructure, owning delivery from architecture to production.</li>
+            <li>Shipped ERC-20, staking and vault contracts in Solidity; trading bots and market-data APIs in TypeScript and Go; and a DeFi aggregator on 0x Protocol.</li>
+            <li>Delivered full-stack SaaS platforms with NestJS, React and Terraform on AWS, and a WhatsApp Business integration in Go.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3><a href="https://github.com/AnemoneDefi/Anemone" rel="noopener">Anemone Protocol</a></h3>
+          <p class="stack">Rust · Solana · Anchor</p>
+          <p>Interest Rate Swap protocol built for the Solana Frontier Hackathon. LP capital is routed into Kamino K-Lend while traders take PayFixed / ReceiveFixed positions with daily settlement. I implemented 9 of 16 Anchor instructions, the TypeScript SDK (<a href="https://www.npmjs.com/package/@anemonedefi/sdk" rel="noopener">@anemonedefi/sdk</a>), the analytics listener and the AWS infrastructure.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/burgossrodrigo/ollama_rust" rel="noopener">ollama_rust</a></h3>
+          <p class="stack">Rust · GKE · LLM serving</p>
+          <p>Self-hosted Qwen3 on GKE behind an Axum API with SSE streaming. Three GPU slots guarded by a Tokio semaphore that returns 503 instead of queueing, per-IP sliding-window rate limiting, and a Spot T4 node pool provisioned with Terraform.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/burgossrodrigo/token_bridge" rel="noopener">token_bridge</a></h3>
+          <p class="stack">Rust · Ethereum · Solana</p>
+          <p>A token bridge between Ethereum and Solana: Hardhat contracts on one side, an Anchor program on the other.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/burgossrodrigo/aggregator" rel="noopener">aggregator</a></h3>
+          <p class="stack">Go · 0x · DeFi</p>
+          <p>A DeFi swap aggregator on top of 0x Protocol, written in Go.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd>Rust, Go, TypeScript, JavaScript, Python, Solidity, Java, Kotlin</dd>
+        <dt>Frameworks</dt>
+        <dd>Axum, Leptos (WASM), NestJS, Express, Gin, React, Next.js, Vite, GraphQL</dd>
+        <dt>Cloud / IaC</dt>
+        <dd>GCP (GKE, Cloud Run, Cloud SQL, Secret Manager), AWS (ECS, ALB, CloudFront, Lambda, DynamoDB), Terraform, Pulumi</dd>
+        <dt>Kubernetes</dt>
+        <dd>GKE, EKS, Helm, KEDA, StatefulSets, Workload Identity, GitOps</dd>
+        <dt>CI/CD</dt>
+        <dd>GitHub Actions, GitLab CI, Workload Identity Federation, Docker</dd>
+        <dt>Observability</dt>
+        <dd>Prometheus, Grafana, Loki, Tempo, OpenTelemetry, Cloud Monitoring</dd>
+        <dt>Data</dt>
+        <dd>PostgreSQL, YugabyteDB, DynamoDB, MongoDB, Redis · Redpanda, Kafka, Debezium</dd>
+        <dt>Blockchain</dt>
+        <dd>Ethereum, Solana (Anchor, SPL Token, Kamino), Solidity, DeFi</dd>
+        <dt>Payments</dt>
+        <dd>Stripe — Checkout, Subscriptions, Webhooks, credit ledger</dd>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education &amp; certifications</h2>
+      <ul class="plain">
+        <li><strong>FIAP</strong> — BTech in Systems Analysis <span class="muted">2022 – 2024</span></li>
+        <li>Ultimate Rust Crash Course — Udemy <span class="muted">2024</span></li>
+        <li>Blockchain Developer on Demand — Consensys <span class="muted">2022</span></li>
+        <li>Ethereum Blockchain Developer Bootcamp with Solidity — Udemy <span class="muted">2022</span></li>
+      </ul>
+      <p class="muted">Portuguese (native) · English (fluent)</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="mailto:rodrigoburgos@live.com">rodrigoburgos@live.com</a> ·
+      <a href="assets/Rodrigo_Burgos_Resume.pdf">Full résumé (PDF)</a>
+    </p>
+  </footer>
+</body>
+</html>
